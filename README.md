@@ -1,5 +1,5 @@
 # medeasy
-hackathon
+Voice-first hospital software for India's public health centres. It shortens patient waits, keeps patients taking their medicines with phone reminders, and enables doctors to dictate prescriptions as well as gives doctors a patient's history in seconds.
 
 ## Voice flow and safety guardrails
 
